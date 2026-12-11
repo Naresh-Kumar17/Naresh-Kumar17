@@ -109,18 +109,6 @@ Handwritten digit recognition model trained using Support Vector Machines with a
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏏 [Cricket Match Management System](https://github.com/Naresh-Kumar17/Cricket-Match-Management-System)
-An animated cricket simulator built with C++ and Qt, with live scorecards and player career statistics.
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-267840?style=flat-square&logo=qt&logoColor=white)
-![File I/O](https://img.shields.io/badge/File_Handling-302b63?style=flat-square)
-
-</td>
-</tr>
 </table>
 
 <br/>
