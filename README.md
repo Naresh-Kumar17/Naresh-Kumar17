@@ -180,7 +180,7 @@ Handwritten digit recognition model trained using Support Vector Machines with a
 
 <br/>
 
-<sub>Live isometric 3D visualization of coding contributions, updated daily.</sub>
+<sub>Live isometric 3D visualization of coding contributions, updated every 6 hours.</sub>
 
 </div>
 

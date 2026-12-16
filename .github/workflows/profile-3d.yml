@@ -2,7 +2,7 @@ name: GitHub-Profile-3D-Contrib
 
 on:
   schedule:
-    - cron: "43 */12 * * *"   # Runs every 12 hours at 00:43 and 12:43 UTC
+    - cron: "43 */6 * * *"   # Runs every 6 hours at 00:43, 06:43, 12:43, and 18:43 UTC
   workflow_dispatch:
   push:
     branches:
