@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="284" viewBox="0 0 500 284" role="img" aria-labelledby="title">
+  <title id="title">Dataset Doctor · Repair missing data</title>
+  <defs>
+    <linearGradient id="panel" x2=".25" y2="1">
+      <stop stop-color="#201833"/><stop offset="1" stop-color="#101623"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#6240ad" stop-opacity=".46"/><stop offset="1" stop-color="#6240ad" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="498" height="282" rx="22"/></clipPath>
+    <linearGradient id="cell" x2=".25" y2="1">
+      <stop stop-color="#b69aff"/><stop offset="1" stop-color="#7d62df"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop stop-color="#c7b5ff" stop-opacity="0"/><stop offset="1" stop-color="#ddd4ff" stop-opacity=".25"/>
+    </linearGradient>
+    <g id="row">
+      <rect width="94" height="30" rx="7"/><rect x="100" width="94" height="30" rx="7"/>
+      <rect x="200" width="94" height="30" rx="7"/><rect x="300" width="94" height="30" rx="7"/>
+    </g>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif }
+      @media (max-width: 275px) {
+        .name { font-size: 43px }
+        .action { font-size: 31px }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #cursor { animation: scan 6s ease-in-out infinite }
+        #fixed { animation: replace 6s ease-in-out infinite }
+        #missing { animation: flag 6s ease-in-out infinite }
+        @keyframes scan { 0%,10% { transform: translateX(-250px); opacity: 0 } 16%,52% { opacity: 1 } 63%,100% { transform: translateX(180px); opacity: 0 } }
+        @keyframes replace { 0%,41%,97%,100% { opacity: 0 } 47%,88% { opacity: 1 } }
+        @keyframes flag { 0%,41%,97%,100% { opacity: 1 } 47%,88% { opacity: 0 } }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="500" height="284" fill="url(#panel)"/>
+    <ellipse cx="250" cy="78" rx="237" ry="146" fill="url(#light)"/>
+    <g transform="translate(53 44)">
+      <g fill="url(#cell)" fill-opacity=".22" stroke="#c4a5ff" stroke-opacity=".4">
+        <use xlink:href="#row"/>
+        <use xlink:href="#row" y="36"/>
+        <use xlink:href="#row" y="72"/>
+      </g>
+      <g stroke="#c7afff" stroke-width="6" stroke-linecap="round" opacity=".8">
+        <path d="M16 15h43m56 0h27m74 0h49m50 0h55"/>
+        <path d="M15 51h28m72 0h56m145 0h34"/>
+        <path d="M15 87h60m40 0h38m62 0h29m72 0h49"/>
+      </g>
+      <g id="missing" opacity="0">
+        <rect x="200" y="36" width="94" height="30" rx="7" fill="#522b55" stroke="#ff9eab"/>
+        <text x="247" y="59" text-anchor="middle" fill="#ffc0c8" font-size="23" font-weight="600">−999</text>
+      </g>
+      <g id="fixed">
+        <rect x="200" y="36" width="94" height="30" rx="7" fill="#84f8d9"/>
+        <path d="M217 51l5 5 9-10" fill="none" stroke="#0e5256" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="242" y="59" fill="#112d39" font-size="23" font-weight="700">24</text>
+      </g>
+      <g id="cursor" opacity="0">
+        <rect x="187" y="-11" width="60" height="124" fill="url(#scan)"/>
+        <path d="M247-11v124" stroke="#f5efff" stroke-width="2"/>
+      </g>
+    </g>
+    <text class="name" x="27" y="215" fill="#f5f8ff" font-size="36" font-weight="700" letter-spacing="-1.4">Dataset Doctor</text>
+    <text class="action" x="29" y="256" fill="#c0a6ff" font-size="24" font-weight="600">Repair missing data</text>
+    <circle cx="450" cy="227" r="25" fill="#c0a6ff" fill-opacity=".09" stroke="#c0a6ff" stroke-opacity=".52" stroke-width="1.5"/>
+    <path d="M441 236l18-18m-17 0h17v17" fill="none" stroke="#c0a6ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="498" height="282" rx="22" stroke="#c0a6ff" stroke-opacity=".23" stroke-width="2" fill="none"/>
+</svg>

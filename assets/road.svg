@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="284" viewBox="0 0 500 284" role="img" aria-labelledby="title">
+  <title id="title">Crash severity · Change road conditions</title>
+  <defs>
+    <linearGradient id="panel" x2=".25" y2="1">
+      <stop stop-color="#2c152d"/><stop offset="1" stop-color="#101623"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#b22d65" stop-opacity=".46"/><stop offset="1" stop-color="#b22d65" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="498" height="282" rx="22"/></clipPath>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe9a4"/><stop offset=".58" stop-color="#ff977f"/><stop offset="1" stop-color="#fa598b"/>
+    </linearGradient>
+    <linearGradient id="pavement" x2="0" y2="1">
+      <stop stop-color="#743551"/><stop offset="1" stop-color="#17172a"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop offset=".7" stop-color="white"/><stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <mask id="horizon"><rect width="500" height="185" fill="url(#fade)"/></mask>
+    <style>
+      text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif }
+      @media (max-width: 275px) {
+        .name { font-size: 43px }
+        .action { font-size: 31px }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #stripes { animation: drive 2.6s linear infinite }
+        @keyframes drive { to { stroke-dashoffset: -48 } }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="500" height="284" fill="url(#panel)"/>
+    <ellipse cx="250" cy="78" rx="237" ry="146" fill="url(#light)"/>
+    <g mask="url(#horizon)">
+      <circle cx="250" cy="94" r="64" fill="url(#sun)"/>
+      <path fill="#552944" d="M0 89l53-30 29 11 39-19 74 40 21-3 33 21 41-31 18 2 29-21 36 13 32-21 95 37v100H0Z"/>
+      <path fill="#281b33" d="M0 71l82 29 52-15 76 26 60-7 34-5 71-14 63 6 62-29v125H0Z"/>
+      <path d="M0 111h500" stroke="#ff779c" stroke-width="2" opacity=".8"/>
+      <path d="M237 111h26l165 74H72Z" fill="url(#pavement)"/>
+      <g fill="none" stroke-linecap="round">
+        <path d="M237 111L72 185M263 111l165 74" stroke="#f68aaf" stroke-width="3"/>
+        <path d="M226 111L13 185M274 111l213 74" stroke="#ffb0ae" opacity=".57" stroke-width="2"/>
+        <path id="stripes" d="M247 111L180 185M253 111l67 74" stroke="#ffe2dc" stroke-dasharray="10 14" stroke-width="3.2"/>
+        <path d="M100 154V48l13 9M400 154V48l-13 9M176 127V82l8 4M324 127V82l-8 4" stroke="#261927" stroke-width="4"/>
+        <path d="M109 55l9 5M391 55l-9 5M181 85l6 3M319 85l-6 3" stroke="#ffdfad" stroke-width="3.8"/>
+      </g>
+    </g>
+    <text class="name" x="27" y="215" fill="#f5f8ff" font-size="36" font-weight="700" letter-spacing="-1.4">Crash severity</text>
+    <text class="action" x="29" y="256" fill="#ff9cc2" font-size="24" font-weight="600">Change road conditions</text>
+    <circle cx="450" cy="227" r="25" fill="#ff9cc2" fill-opacity=".09" stroke="#ff9cc2" stroke-opacity=".52" stroke-width="1.5"/>
+    <path d="M441 236l18-18m-17 0h17v17" fill="none" stroke="#ff9cc2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="498" height="282" rx="22" stroke="#ff9cc2" stroke-opacity=".23" stroke-width="2" fill="none"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="200" viewBox="0 0 224 200">
+  <title>Sample B · SVM prediction 9</title>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <rect width="13" height="13" rx="1" fill="#243249"/>
+    </pattern>
+  </defs>
+  <rect width="224" height="200" rx="18" fill="#101a2c"/>
+  <g transform="translate(53 20)">
+    <rect width="118" height="118" fill="url(#grid)"/>
+      <path fill="#8cf4da" opacity="0.75" d="M30 0h13v13h-13zM60 90h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.625" d="M45 0h13v13h-13zM75 30h13v13h-13zM75 105h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.875" d="M30 15h13v13h-13zM75 15h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="1" d="M45 15h13v13h-13zM60 15h13v13h-13zM45 30h13v13h-13zM45 45h13v13h-13zM60 45h13v13h-13zM75 60h13v13h-13zM75 75h13v13h-13zM75 90h13v13h-13zM45 105h13v13h-13zM60 105h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.813" d="M30 30h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.938" d="M60 30h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.063" d="M90 30h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.688" d="M30 45h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.438" d="M75 45h13v13h-13zM60 60h13v13h-13zM90 60h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.25" d="M45 60h13v13h-13zM60 75h13v13h-13zM45 90h13v13h-13zM90 90h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.563" d="M90 75h13v13h-13zM30 105h13v13h-13z"/>
+      <path fill="#8cf4da" opacity="0.313" d="M30 90h13v13h-13z"/>
+  </g>
+  <text x="112" y="178" fill="#ebf3ff" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="600">SVM → 9</text>
+</svg>
