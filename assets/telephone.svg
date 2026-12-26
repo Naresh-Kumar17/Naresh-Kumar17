@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
+  <title>Lumora Voice Agent</title>
+  <desc>A black rotary phone on vermilion paper. Open the clinical appointment agent.</desc>
+  <rect width="600" height="250" fill="#ce3518"/>
+  <g fill="#fff8e9" font-family="Georgia, 'Times New Roman', serif" letter-spacing="-3">
+    <text x="25" y="112" font-size="84">Lumora</text>
+    <text x="25" y="185" font-size="62" font-style="italic">Voice Agent</text>
+  </g>
+  <g transform="translate(454 125) rotate(-10)" fill="#1d211e">
+    <path d="M97-43C158-38 102 32 128 44C149 54 152 21 168 22S197 73 192 94" fill="none" stroke="#1d211e" stroke-width="8"/>
+    <path d="M-96 71Q-96 53-67-7L-51-44H-37V-30H36V-44H50L66-7Q94 53 94 71V85H-96Z"/>
+    <path d="M-113-40L-111-59Q-110-75-93-81C-39-101 39-101 93-81Q110-75 111-59L113-40L61-31L57-49C30-57-30-57-57-49L-61-31Z"/>
+    <path d="M-114-36L-60-27L-63-12Q-88-12-117-21ZM114-36L60-27L63-12Q88-12 117-21Z"/>
+    <circle cy="24" r="48" fill="none" stroke="#f6f2e6" stroke-width="2"/>
+    <circle cy="24" r="21" fill="#f6f2e6"/>
+    <path d="M-9 24H9" stroke="#1d211e" stroke-width="2"/>
+    <g fill="#f6f2e6">
+      <circle cx="34.8" cy="12.7" r="7.4"/>
+      <circle cx="24.5" cy="-3.2" r="7.4"/>
+      <circle cx="7.6" cy="-11.8" r="7.4"/>
+      <circle cx="-11.3" cy="-10.8" r="7.4"/>
+      <circle cx="-27.2" cy="-.5" r="7.4"/>
+      <circle cx="-35.8" cy="16.4" r="7.4"/>
+      <circle cx="-34.8" cy="35.3" r="7.4"/>
+      <circle cx="-24.5" cy="51.2" r="7.4"/>
+      <circle cx="-7.6" cy="59.8" r="7.4"/>
+      <circle cx="11.3" cy="58.8" r="7.4"/>
+    </g>
+    <path d="M42 43l-17-8 14 17" fill="#f6f2e6"/>
+  </g>
+</svg>
