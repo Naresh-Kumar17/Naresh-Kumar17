@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - '.github/workflows/profile-3d.yml'
+      - '.github/scripts/contribution_model.py'
 
 permissions:
   contents: write
@@ -27,12 +28,14 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit & Push generated SVGs
+      - name: Build the interactive 3D model
+        run: python3 .github/scripts/contribution_model.py
+
+      - name: Publish the graph and model together
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          find profile-3d-contrib/ -type f ! -name 'profile-night-view.svg' -delete
-          git add -A profile-3d-contrib/
+          git add -- profile-3d-contrib/profile-night-view.svg profile-3d-contrib/contributions.stl
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else

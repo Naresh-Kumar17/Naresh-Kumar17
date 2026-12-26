@@ -1,202 +1,153 @@
-<div align="center">
+<table>
+<tr>
+<td width="54%" valign="middle">
 
 # Naresh Kumar
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=560&lines=Data+Science+Undergrad+%40+FAST-NUCES+Karachi;Machine+Learning+%26+Predictive+Analytics;Python+%7C+Pandas+%7C+Scikit-Learn+%7C+Streamlit;Creator+of+Cosmos+3D+Portfolio" alt="Typing SVG" />
+I study **Data Science at FAST-NUCES Karachi**. I build voice agents, forecast air pollution in Karachi and test how data quality affects predictions.
+
+[**Explore my 3D portfolio ↗**](https://nareshkumar17.netlify.app/) · [Résumé](https://nareshkumar17.netlify.app/resume.pdf)
+
+[LinkedIn](https://www.linkedin.com/in/naresh-kumar-ds) · [Email](mailto:wdnaresh@gmail.com) · [3D contributions](#3d-contribution-graph)
+
+</td>
+<td width="46%" align="center">
+
+<a href="https://nareshkumar17.netlify.app/">
+  <img src="https://raw.githubusercontent.com/Naresh-Kumar17/portoflio_naresh/main/docs/preview/orbit.gif" width="100%" alt="Open Cosmos, an interactive constellation of my projects and skills" />
 </a>
 
-<br/>
+[**Cosmos**](https://nareshkumar17.netlify.app/) · [How I built it](https://github.com/Naresh-Kumar17/portoflio_naresh)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naresh-kumar-ds)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wdnaresh@gmail.com)
-[![Portfolio](https://img.shields.io/badge/3D_Cosmos_Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://nareshkumar17.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naresh-Kumar17)
-![Views](https://komarev.com/ghpvc/?username=Naresh-Kumar17&label=Profile+Views&color=38bdf8&style=for-the-badge)
+</td>
+</tr>
+</table>
 
-</div>
-
-<br/>
-
-## 👋 About Me
-
-Data Science undergraduate at **FAST-NUCES Karachi** passionate about turning raw data into actionable intelligence. I build **machine learning pipelines**, **interactive analytics dashboards**, and immersive **3D web interfaces**, backed by continuous practice in **algorithms and data structures**.
-
-<div align="center">
-
-| 🎓 Studying | 🛠️ Building | 🧠 Exploring | 🏁 Practicing |
-|:---:|:---:|:---:|:---:|
-| BS Data Science @ FAST-NUCES | ML models & predictive dashboards | Deep Learning & Time-Series | Algorithms & Problem Solving |
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
+## Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🎙️ [Lumora Clinical Voice Agent](https://github.com/Naresh-Kumar17/Voice_Agent)
-A real-time voice receptionist that checks doctor availability, books and reschedules appointments, and syncs with Google Calendar.
 
-![LiveKit](https://img.shields.io/badge/LiveKit-007A64?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white)
-![Deepgram](https://img.shields.io/badge/Deepgram-117A58?style=flat-square)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-232323?style=flat-square&logo=elevenlabs&logoColor=white)
+A voice receptionist that checks a doctor's calendar, books appointments and handles changes during a call.
+
+`LiveKit` `FastAPI` `Deepgram` `ElevenLabs`
+
+<details>
+<summary><strong>What if the 9:30 slot is taken?</strong></summary>
+
+In two test calls, the same slot is busy. One caller accepts another time. The other can only make 9:30, so the agent should end the call without booking. The tests check both outcomes.
+
+[Read the call scenarios](https://github.com/Naresh-Kumar17/Voice_Agent/blob/main/evaluation/scenarios/scenario_definitions.py)
+
+</details>
+
+[Explore the evaluation suite →](https://github.com/Naresh-Kumar17/Voice_Agent/tree/main/evaluation)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🩺 [Dataset Doctor](https://github.com/Naresh-Kumar17/Dataset-Doctor)
-A toolkit that flags data leakage, missing values, and other tabular data issues, lets users compare fixes, and exports reproducible cleaning steps.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-B85C00?style=flat-square&logo=scikitlearn&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-3730A3?style=flat-square)
+A toolkit that flags data leakage, compares fixes against a baseline and exports the cleaning steps as Python.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`pandas` `scikit-learn` `FastAPI` `MCP`
 
-### 🌌 [Cosmos: 3D Data Science Portfolio](https://nareshkumar17.netlify.app/)
-An interactive 3D developer portfolio with a custom Canvas 2D renderer and Motion animations, showcasing data science projects.
+<details>
+<summary><strong>Can you spot the data leak?</strong></summary>
 
-![Canvas 2D](https://img.shields.io/badge/Canvas_2D-C94016?style=flat-square&logo=html5&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+A delivery time is missing. The other training orders took **12, 18, 30 and 84 minutes**. A test order took **150 minutes**. Using the training median, should the missing value be **24** or **30**?
 
-</td>
-<td width="50%" valign="top">
+<details>
+<summary>Check your answer</summary>
 
-### 🌤️ [Karachi Air Quality Forecasting](https://github.com/Naresh-Kumar17/Air_Quality_Forcasating-)
-Real-time air quality forecasting for Karachi using SARIMA & Isolation Forest, featuring an interactive live Streamlit dashboard.
+**24 minutes** is the midpoint of 18 and 30. Including the test order shifts the median to 30, letting the test set influence training.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+</details>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-### 🚗 [Road Accident Severity Prediction](https://github.com/Naresh-Kumar17/Road-Accident-Severity)
-Exploratory data analysis and predictive classification on UK road accident datasets to predict and evaluate injury severity.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![EDA](https://img.shields.io/badge/EDA-38bdf8?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### ✍️ [SVM Handwritten Digits Classifier](https://github.com/Naresh-Kumar17/svm-handwritten-digits)
-Handwritten digit recognition model trained using Support Vector Machines with an interactive drawing canvas for real-time predictions.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![SVM](https://img.shields.io/badge/SVM-38bdf8?style=flat-square)
+[Try the repair demo →](https://nareshkumar17.netlify.app/projects/dataset-doctor)
 
 </td>
 </tr>
 </table>
 
-<br/>
+## Try a model
 
-## 🧰 Tech Stack
+| Experiment | What to try |
+| --- | --- |
+| [**Handwritten digits**](https://github.com/Naresh-Kumar17/svm-handwritten-digits) | [Draw a seven](https://nareshkumar17.netlify.app/projects/svm-handwritten-digits), then add a crossbar. Does the SVM still recognize it at 8 × 8 pixels? |
+| [**Karachi air quality**](https://github.com/Naresh-Kumar17/Air_Quality_Forcasating-) | [Replay the PM₂.₅ forecast](https://nareshkumar17.netlify.app/projects/air-quality-forecasting). Switch between 24, 48 and 72 hours and look for the largest miss. |
+| [**Road accident severity**](https://github.com/Naresh-Kumar17/Road-Accident-Severity) | [Change the time of day](https://nareshkumar17.netlify.app/projects/road-accident-severity) on a dry road in clear weather. Does the random forest change its prediction? |
 
-<div align="center">
+<details>
+<summary><strong>Reveal the crash model's afternoon and night predictions</strong></summary>
 
-**Languages & Web Standards**
+For a two-vehicle crash on a 30 mph urban road, the model's severe injury score rises from **39.5% at 2 PM** to **55.2% at 1 AM** with streetlights. It crosses the 50% threshold, changing the predicted class from slight to severe.
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,html,css&amp;theme=dark&amp;perline=7" alt="Python, TypeScript, JavaScript, C, C++, HTML, and CSS" />
+[![The night scenario shows a severe score of 55.2%. Open the interactive comparison.](https://raw.githubusercontent.com/Naresh-Kumar17/portoflio_naresh/main/docs/preview/road.png)](https://nareshkumar17.netlify.app/projects/road-accident-severity)
 
-![x86 Assembly](https://img.shields.io/badge/x86_Assembly-374151?style=flat-square)
+The model learned from a balanced sample of reported UK injury crashes. These scores describe severity given a crash. [Explore all 64 scenarios](https://github.com/Naresh-Kumar17/portoflio_naresh#crash-severity)
 
-<br/>
+</details>
 
-**Data Science & Machine Learning**
+<details>
+<summary><strong>More projects in price analysis, route planning and public services</strong></summary>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-3851A2?style=for-the-badge&logo=scipy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-B85C00?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![statsmodels](https://img.shields.io/badge/statsmodels-40568F?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-C72D35?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-BF550B?style=for-the-badge&logo=jupyter&logoColor=white)
+- [Discount Check](https://github.com/Naresh-Kumar17/discount-check) compares advertised discounts with price history. [See why the first five listings were inconclusive.](https://github.com/Naresh-Kumar17/discount-check/blob/main/report/report.md)
+- [Karachi Smart Route Finder](https://github.com/Naresh-Kumar17/Karachi-Smart-Route-Finder) uses a C++ routing engine and OpenStreetMap data to trace paths across Karachi.
+- [Rahbar](https://github.com/Naresh-Kumar17/lastmile-ai-rails) helps people check eligibility for public assistance using voice prompts and offline tools.
 
-<br/>
+</details>
 
-**AI & Real-Time Voice**
+## 3D contribution graph
 
-![LiveKit](https://img.shields.io/badge/LiveKit-007A64?style=for-the-badge)
-![Deepgram](https://img.shields.io/badge/Deepgram-117A58?style=for-the-badge)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-232323?style=for-the-badge&logo=elevenlabs&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-3730A3?style=for-the-badge)
+[**Open the interactive 3D model →**](https://github.com/Naresh-Kumar17/Naresh-Kumar17/blob/main/profile-3d-contrib/contributions.stl) · Drag to rotate, scroll to zoom, or right-drag to pan.
 
-<br/>
+<a href="https://github.com/Naresh-Kumar17/Naresh-Kumar17/blob/main/profile-3d-contrib/contributions.stl">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="My GitHub contribution calendar. Each column represents one day. Open the rotatable model." />
+</a>
 
-**Application Frameworks & Libraries**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Naresh-Kumar17/Naresh-Kumar17/output/streak.svg" width="495" alt="My current GitHub streak, longest streak and total contributions" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,vite,tailwind,bootstrap,qt&amp;theme=dark&amp;perline=7" alt="FastAPI, React, Next.js, Vite, Tailwind CSS, Bootstrap, and Qt" />
+<details>
+<summary><strong>Watch the snake trace my contributions</strong></summary>
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naresh-Kumar17/Naresh-Kumar17/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Naresh-Kumar17/Naresh-Kumar17/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake clearing the squares of my contribution calendar" />
+</picture>
 
-**Databases, Tools & Deployment**
+</details>
 
-<img src="https://skillicons.dev/icons?i=sqlite,postgres,firebase,docker,git,github,githubactions,aws,vercel,netlify&amp;theme=dark&amp;perline=5" alt="SQLite, PostgreSQL, Firebase, Docker, Git, GitHub, GitHub Actions, AWS, Vercel, and Netlify" />
+## Tech stack
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,sklearn,fastapi,ts,react,cpp,postgres,docker,aws,githubactions&amp;theme=dark&amp;perline=10" alt="Python, scikit-learn, FastAPI, TypeScript, React, C++, PostgreSQL, Docker, AWS and GitHub Actions" />
+</p>
 
-<br/>
+| What I work on | Tools & methods |
+| --- | --- |
+| Data analysis & forecasting | Python, pandas, NumPy, SciPy, statsmodels, Matplotlib, Seaborn, Jupyter |
+| Machine learning | scikit-learn, imbalanced-learn, decision trees, random forests, support vector machines |
+| Voice & AI agents | LiveKit, Deepgram, ElevenLabs, Gemini, LangGraph, MCP |
+| Apps & APIs | Streamlit, FastAPI, React, Next.js, TypeScript, Vite, Tailwind CSS |
+| Storage & deployment | PostgreSQL, SQLite, Firebase, Docker, GitHub Actions, AWS, Vercel, Netlify |
 
-## 📊 GitHub Analytics
+<details>
+<summary><strong>Languages and systems projects</strong></summary>
 
-<div align="center">
+The [Karachi route planner](https://github.com/Naresh-Kumar17/Karachi-Smart-Route-Finder) pairs C++ graph algorithms with a Python desktop interface. In my [x86 assembly project](https://github.com/Naresh-Kumar17/2048-Game), I worked on tile spawning, scoring and undo.
 
-<img width="60%" src="https://raw.githubusercontent.com/Naresh-Kumar17/Naresh-Kumar17/output/streak.svg" alt="Naresh Kumar's GitHub Streak" />
+</details>
 
-</div>
+---
 
-<br/>
+I’m open to collaborating on **data quality, forecasting and voice AI**. [Email me](mailto:wdnaresh@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/naresh-kumar-ds)
 
-## 🧊 3D Contribution Graph
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-view.svg" alt="Naresh Kumar's 3D Contribution Graph" width="100%"/>
-
-<br/>
-
-<sub>Live isometric 3D visualization of coding contributions, updated every 6 hours.</sub>
-
-</div>
-
-<br/>
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-I'm open to collaborations on Data Science, Machine Learning, and innovative software projects. Reach out anytime!
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/naresh-kumar-ds)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wdnaresh@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naresh-Kumar17)
-[![3D Portfolio](https://img.shields.io/badge/3D_Cosmos_Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://nareshkumar17.netlify.app/)
-
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=Naresh-Kumar17&label=Profile+views&color=3858a8&style=flat-square)
